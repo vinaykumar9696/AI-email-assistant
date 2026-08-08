@@ -1,0 +1,6 @@
+{
+  "name": "AI Email Assistant",
+  "description": "An intelligent email management app with AI-powered summarization, smart reply generation, priority detection, task & deadline extraction, spam identification, voice summaries, and sentiment analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
